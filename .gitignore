@@ -1,0 +1,10 @@
+# Build directories
+build/
+
+# VS Code
+.vscode/
+
+# Compiled binaries
+*.exe
+*.obj
+*.o
